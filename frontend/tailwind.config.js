@@ -1,0 +1,187 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  darkMode: 'class',
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        brand: {
+          50: '#fffdf0',
+          100: '#fff9d4',
+          200: '#fff0a8',
+          300: '#ffe46b',
+          400: '#ffd43b',
+          500: '#f5c000',
+          600: '#d49e00',
+          700: '#a87a00',
+          800: '#8a6200',
+          900: '#704f00',
+          950: '#3d2a00',
+        },
+        accent: {
+          50: '#eefbfd',
+          100: '#d4f4f9',
+          200: '#aee9f4',
+          300: '#75d8eb',
+          400: '#35bedb',
+          500: '#19a3c0',
+          600: '#1884a1',
+          700: '#1a6b83',
+          800: '#1e586c',
+          900: '#1d495b',
+          950: '#0d303e',
+        },
+        surface: {
+          50: '#f8fafc',
+          100: '#f1f5f9',
+          200: '#e2e8f0',
+          300: '#cbd5e1',
+          400: '#94a3b8',
+          500: '#64748b',
+          600: '#475569',
+          700: '#334155',
+          800: '#1e293b',
+          900: '#0f172a',
+          950: '#020617',
+        },
+      },
+      fontFamily: {
+        sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+        display: ['Inter', 'system-ui', 'sans-serif'],
+      },
+      fontSize: {
+        '2xs': ['0.625rem', { lineHeight: '0.875rem' }],
+      },
+      boxShadow: {
+        'glow': '0 0 40px -10px rgba(245, 192, 0, 0.4)',
+        'glow-lg': '0 0 80px -20px rgba(245, 192, 0, 0.5)',
+        'glow-blue': '0 0 40px -10px rgba(25, 163, 192, 0.4)',
+        'card': '0 1px 3px rgba(15, 23, 42, 0.04), 0 1px 2px rgba(15, 23, 42, 0.06)',
+        'card-hover': '0 20px 50px -12px rgba(15, 23, 42, 0.15)',
+        'soft': '0 2px 15px -3px rgba(15, 23, 42, 0.08)',
+        'soft-lg': '0 10px 40px -10px rgba(15, 23, 42, 0.12)',
+      },
+      backgroundImage: {
+        'hero-gradient': 'linear-gradient(135deg, #0f172a 0%, #1a365d 40%, #1d495b 70%, #0d303e 100%)',
+        'hero-overlay': 'linear-gradient(135deg, rgba(15,23,42,0.88) 0%, rgba(15,23,42,0.6) 40%, rgba(15,23,42,0.3) 100%)',
+        'card-gradient': 'linear-gradient(135deg, rgba(255,255,255,0.9) 0%, rgba(248,250,252,0.95) 100%)',
+        'mesh-1': 'radial-gradient(at 0% 0%, rgba(245, 192, 0, 0.15) 0px, transparent 50%), radial-gradient(at 100% 100%, rgba(25, 163, 192, 0.1) 0px, transparent 50%)',
+        'mesh-2': 'radial-gradient(at 20% 80%, rgba(245, 192, 0, 0.08) 0px, transparent 50%), radial-gradient(at 80% 20%, rgba(25, 163, 192, 0.12) 0px, transparent 50%)',
+      },
+      animation: {
+        'fade-in': 'fadeIn 0.6s ease-out forwards',
+        'fade-up': 'fadeUp 0.6s ease-out forwards',
+        'fade-down': 'fadeDown 0.4s ease-out forwards',
+        'slide-in-right': 'slideInRight 0.4s ease-out forwards',
+        'scale-in': 'scaleIn 0.4s ease-out forwards',
+        'float': 'float 6s ease-in-out infinite',
+        'float-delayed': 'float 8s ease-in-out 2s infinite',
+        'pulse-glow': 'pulseGlow 2s ease-in-out infinite',
+        'shimmer': 'shimmer 2s ease-in-out infinite',
+        'spin-slow': 'spin 20s linear infinite',
+        'ray-pulse': 'rayPulse 3s ease-in-out infinite',
+        'sun-glow': 'sunGlow 2s ease-in-out infinite',
+        'energy-drop': 'energyDrop 1.5s ease-in-out infinite',
+        'cell-shimmer': 'cellShimmer 3s ease-in-out infinite',
+        'scan': 'scan 2.5s ease-in-out infinite',
+        'dash-flow': 'dashFlow 2s linear infinite',
+        'count-up': 'countUp 0.8s ease-out forwards',
+        'scroll-reveal': 'fadeUp 0.7s ease-out forwards',
+        'particle-float': 'particleFloat 6s ease-in infinite',
+        'marquee': 'marqueeScroll 30s linear infinite',
+        'loading-bar': 'loadingBar 1.2s ease-in-out infinite',
+        'bounce': 'bounceSoft 2s ease-in-out infinite',
+      },
+      keyframes: {
+        fadeIn: {
+          '0%': { opacity: '0' },
+          '100%': { opacity: '1' },
+        },
+        fadeUp: {
+          '0%': { opacity: '0', transform: 'translateY(24px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        fadeDown: {
+          '0%': { opacity: '0', transform: 'translateY(-12px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        slideInRight: {
+          '0%': { opacity: '0', transform: 'translateX(20px)' },
+          '100%': { opacity: '1', transform: 'translateX(0)' },
+        },
+        scaleIn: {
+          '0%': { opacity: '0', transform: 'scale(0.95)' },
+          '100%': { opacity: '1', transform: 'scale(1)' },
+        },
+        float: {
+          '0%, 100%': { transform: 'translateY(0px)' },
+          '50%': { transform: 'translateY(-20px)' },
+        },
+        pulseGlow: {
+          '0%, 100%': { boxShadow: '0 0 20px -5px rgba(245, 192, 0, 0.3)' },
+          '50%': { boxShadow: '0 0 40px -5px rgba(245, 192, 0, 0.6)' },
+        },
+        shimmer: {
+          '0%': { backgroundPosition: '-200% 0' },
+          '100%': { backgroundPosition: '200% 0' },
+        },
+        rayPulse: {
+          '0%, 100%': { opacity: '0.3', transform: 'scaleY(1) rotate(var(--tw-rotate, 0deg))' },
+          '50%': { opacity: '0.8', transform: 'scaleY(1.4) rotate(var(--tw-rotate, 0deg))' },
+        },
+        sunGlow: {
+          '0%, 100%': { opacity: '0.5', transform: 'scale(0.95)' },
+          '50%': { opacity: '1', transform: 'scale(1.1)' },
+        },
+        energyDrop: {
+          '0%': { opacity: '0.2', transform: 'translateY(-8px) scale(0.5)' },
+          '50%': { opacity: '1', transform: 'translateY(4px) scale(1)' },
+          '100%': { opacity: '0.2', transform: 'translateY(16px) scale(0.5)' },
+        },
+        cellShimmer: {
+          '0%, 100%': { opacity: '0.4' },
+          '50%': { opacity: '0.8' },
+        },
+        scan: {
+          '0%': { top: '0%', opacity: '0' },
+          '30%': { opacity: '1' },
+          '70%': { opacity: '1' },
+          '100%': { top: '100%', opacity: '0' },
+        },
+        dashFlow: {
+          '0%': { strokeDashoffset: '0' },
+          '100%': { strokeDashoffset: '-16' },
+        },
+        countUp: {
+          '0%': { opacity: '0', transform: 'translateY(12px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        particleFloat: {
+          '0%': { transform: 'translateY(0) translateX(0) scale(0)', opacity: '0' },
+          '10%': { opacity: '1', transform: 'translateY(-10vh) translateX(0) scale(1)' },
+          '90%': { opacity: '1' },
+          '100%': { transform: 'translateY(-100vh) translateX(20px) scale(0)', opacity: '0' },
+        },
+        marqueeScroll: {
+          '0%': { transform: 'translateX(0)' },
+          '100%': { transform: 'translateX(-50%)' },
+        },
+        loadingBar: {
+          '0%': { transform: 'translateX(-100%)' },
+          '100%': { transform: 'translateX(100%)' },
+        },
+        bounceSoft: {
+          '0%, 100%': { transform: 'translateY(0)' },
+          '50%': { transform: 'translateY(8px)' },
+        },
+      },
+      transitionDuration: {
+        '400': '400ms',
+      },
+    },
+  },
+  plugins: [require('@tailwindcss/typography')],
+}

@@ -1,0 +1,29 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.env
+*.db
+*.sqlite3
+
+# ── Frontend / Node ──
+node_modules/
+dist/
+
+# ── Docker ──
+docker-compose.override.yml
+
+# ── Uploads (generados por usuarios) ──
+backend/uploads/
+
+# ── IDE ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS ──
+.DS_Store
+Thumbs.db
